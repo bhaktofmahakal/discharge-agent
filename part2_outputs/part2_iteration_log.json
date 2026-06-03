@@ -1,0 +1,53 @@
+[
+  {
+    "iteration": 0,
+    "strategy": "baseline",
+    "raw_reward": 0.9473,
+    "gated_reward": 0.9473,
+    "complete_enough": true,
+    "section_scores": {
+      "patient_demographics": 0.8452,
+      "principal_diagnosis": 0.7719,
+      "secondary_diagnoses": 1.0,
+      "hospital_course": 1.0,
+      "discharge_medications": 1.0,
+      "follow_up_instructions": 0.6797,
+      "pending_results": 1.0,
+      "discharge_condition": 1.0
+    }
+  },
+  {
+    "iteration": 1,
+    "strategy": "with_correction_memory",
+    "raw_reward": 0.9624,
+    "gated_reward": 0.9624,
+    "complete_enough": true,
+    "section_scores": {
+      "patient_demographics": 0.8452,
+      "principal_diagnosis": 0.7719,
+      "secondary_diagnoses": 1.0,
+      "hospital_course": 1.0,
+      "discharge_medications": 1.0,
+      "follow_up_instructions": 0.8817,
+      "pending_results": 1.0,
+      "discharge_condition": 1.0
+    }
+  },
+  {
+    "iteration": 2,
+    "strategy": "with_correction_memory",
+    "raw_reward": 0.9657,
+    "gated_reward": 0.9657,
+    "complete_enough": true,
+    "section_scores": {
+      "patient_demographics": 0.8452,
+      "principal_diagnosis": 0.7719,
+      "secondary_diagnoses": 1.0,
+      "hospital_course": 1.0,
+      "discharge_medications": 1.0,
+      "follow_up_instructions": 0.9261,
+      "pending_results": 1.0,
+      "discharge_condition": 1.0
+    }
+  }
+]

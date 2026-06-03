@@ -1,0 +1,58 @@
+{
+  "experiment": "contextual_bandit_prompt_selection",
+  "case_id": "case_01_dka",
+  "n_iterations": 3,
+  "epsilon": 0.15,
+  "min_complete_length": 50,
+  "before_mean_reward": 0.9585,
+  "after_mean_reward": 0.9585,
+  "improvement_pct": 0.0,
+  "best_strategy": "with_correction_memory",
+  "best_strategy_q_value": 0.9641,
+  "final_q_values": {
+    "baseline": 0.9473,
+    "verbose_context": 0.5,
+    "structured_format": 0.5,
+    "with_correction_memory": 0.9641,
+    "doctor_style": 0.5
+  },
+  "n_pulls": {
+    "baseline": 1,
+    "verbose_context": 0,
+    "structured_format": 0,
+    "with_correction_memory": 2,
+    "doctor_style": 0
+  },
+  "per_section_first_5": {
+    "patient_demographics": 0.0,
+    "principal_diagnosis": 0.0,
+    "secondary_diagnoses": 0.0,
+    "hospital_course": 0.0,
+    "discharge_medications": 0.0,
+    "follow_up_instructions": 0.0,
+    "pending_results": 0.0,
+    "discharge_condition": 0.0
+  },
+  "per_section_last_5": {
+    "patient_demographics": 0.0,
+    "principal_diagnosis": 0.0,
+    "secondary_diagnoses": 0.0,
+    "hospital_course": 0.0,
+    "discharge_medications": 0.0,
+    "follow_up_instructions": 0.0,
+    "pending_results": 0.0,
+    "discharge_condition": 0.0
+  },
+  "per_section_delta": {
+    "patient_demographics": 0.0,
+    "principal_diagnosis": 0.0,
+    "secondary_diagnoses": 0.0,
+    "hospital_course": 0.0,
+    "discharge_medications": 0.0,
+    "follow_up_instructions": 0.0,
+    "pending_results": 0.0,
+    "discharge_condition": 0.0
+  },
+  "n_completeness_violations": 0,
+  "timestamp_utc": "2026-06-03T20:42:08.122999+00:00"
+}

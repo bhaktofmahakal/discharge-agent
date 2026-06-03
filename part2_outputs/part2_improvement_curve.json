@@ -1,0 +1,32 @@
+{
+  "iterations": [
+    0,
+    1,
+    2
+  ],
+  "rolling_avg_reward": [
+    0.9473,
+    0.9548,
+    0.9585
+  ],
+  "per_iteration_reward": [
+    0.9473,
+    0.9624,
+    0.9657
+  ],
+  "final_q_values": {
+    "baseline": 0.9473,
+    "verbose_context": 0.5,
+    "structured_format": 0.5,
+    "with_correction_memory": 0.9641,
+    "doctor_style": 0.5
+  },
+  "n_pulls": {
+    "baseline": 1,
+    "verbose_context": 0,
+    "structured_format": 0,
+    "with_correction_memory": 2,
+    "doctor_style": 0
+  },
+  "best_strategy": "with_correction_memory"
+}

@@ -1,0 +1,742 @@
+{
+  "experiment": "contextual_bandit_multi_case",
+  "n_cases": 4,
+  "case_ids": [
+    "case_01_dka",
+    "case_02_pyelo",
+    "case_03_cap",
+    "case_04_chf"
+  ],
+  "n_iterations_per_case": 20,
+  "epsilon": 0.15,
+  "min_complete_length": 50,
+  "per_case": [
+    {
+      "case_id": "case_01_dka",
+      "description": "DKA + T2DM, image-only source notes (mirrors patient_2).",
+      "n_iterations": 20,
+      "before_mean_reward": 0.9541,
+      "after_mean_reward": 0.9605,
+      "improvement_pct": 0.67,
+      "best_strategy": "with_correction_memory",
+      "best_strategy_q_value": 0.9673,
+      "final_q_values": {
+        "baseline": 0.9473,
+        "verbose_context": 0.9534,
+        "structured_format": 0.5,
+        "with_correction_memory": 0.9673,
+        "doctor_style": 0.9644
+      },
+      "n_pulls": {
+        "baseline": 5,
+        "verbose_context": 2,
+        "structured_format": 0,
+        "with_correction_memory": 7,
+        "doctor_style": 6
+      },
+      "n_completeness_violations": 0,
+      "per_iteration": [
+        {
+          "iteration": 0,
+          "strategy": "baseline",
+          "raw_reward": 0.9473,
+          "gated_reward": 0.9473,
+          "complete_enough": true
+        },
+        {
+          "iteration": 1,
+          "strategy": "baseline",
+          "raw_reward": 0.9473,
+          "gated_reward": 0.9473,
+          "complete_enough": true
+        },
+        {
+          "iteration": 2,
+          "strategy": "baseline",
+          "raw_reward": 0.9473,
+          "gated_reward": 0.9473,
+          "complete_enough": true
+        },
+        {
+          "iteration": 3,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 4,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 5,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 6,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 7,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 8,
+          "strategy": "baseline",
+          "raw_reward": 0.9473,
+          "gated_reward": 0.9473,
+          "complete_enough": true
+        },
+        {
+          "iteration": 9,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 10,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 11,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9534,
+          "gated_reward": 0.9534,
+          "complete_enough": true
+        },
+        {
+          "iteration": 12,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 13,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 14,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9644,
+          "gated_reward": 0.9644,
+          "complete_enough": true
+        },
+        {
+          "iteration": 15,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 16,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 17,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9534,
+          "gated_reward": 0.9534,
+          "complete_enough": true
+        },
+        {
+          "iteration": 18,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9673,
+          "gated_reward": 0.9673,
+          "complete_enough": true
+        },
+        {
+          "iteration": 19,
+          "strategy": "baseline",
+          "raw_reward": 0.9473,
+          "gated_reward": 0.9473,
+          "complete_enough": true
+        }
+      ]
+    },
+    {
+      "case_id": "case_02_pyelo",
+      "description": "Bilateral pyelonephritis, antibiotic course complete.",
+      "n_iterations": 20,
+      "before_mean_reward": 0.9639,
+      "after_mean_reward": 0.9683,
+      "improvement_pct": 0.45,
+      "best_strategy": "doctor_style",
+      "best_strategy_q_value": 0.9769,
+      "final_q_values": {
+        "baseline": 0.9553,
+        "verbose_context": 0.9553,
+        "structured_format": 0.5,
+        "with_correction_memory": 0.9553,
+        "doctor_style": 0.9769
+      },
+      "n_pulls": {
+        "baseline": 5,
+        "verbose_context": 2,
+        "structured_format": 0,
+        "with_correction_memory": 1,
+        "doctor_style": 12
+      },
+      "n_completeness_violations": 0,
+      "per_iteration": [
+        {
+          "iteration": 0,
+          "strategy": "baseline",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 1,
+          "strategy": "baseline",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 2,
+          "strategy": "baseline",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 3,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 4,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 5,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 6,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 7,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 8,
+          "strategy": "baseline",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 9,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 10,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 11,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 12,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 13,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 14,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 15,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 16,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 17,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        },
+        {
+          "iteration": 18,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9769,
+          "gated_reward": 0.9769,
+          "complete_enough": true
+        },
+        {
+          "iteration": 19,
+          "strategy": "baseline",
+          "raw_reward": 0.9553,
+          "gated_reward": 0.9553,
+          "complete_enough": true
+        }
+      ]
+    },
+    {
+      "case_id": "case_03_cap",
+      "description": "Community-acquired pneumonia in elderly with multiple comorbidities.",
+      "n_iterations": 20,
+      "before_mean_reward": 0.982,
+      "after_mean_reward": 0.9825,
+      "improvement_pct": 0.06,
+      "best_strategy": "doctor_style",
+      "best_strategy_q_value": 0.9836,
+      "final_q_values": {
+        "baseline": 0.9809,
+        "verbose_context": 0.9809,
+        "structured_format": 0.5,
+        "with_correction_memory": 0.9809,
+        "doctor_style": 0.9836
+      },
+      "n_pulls": {
+        "baseline": 5,
+        "verbose_context": 2,
+        "structured_format": 0,
+        "with_correction_memory": 1,
+        "doctor_style": 12
+      },
+      "n_completeness_violations": 0,
+      "per_iteration": [
+        {
+          "iteration": 0,
+          "strategy": "baseline",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 1,
+          "strategy": "baseline",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 2,
+          "strategy": "baseline",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 3,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 4,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 5,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 6,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 7,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 8,
+          "strategy": "baseline",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 9,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 10,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 11,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 12,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 13,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 14,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 15,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 16,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 17,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        },
+        {
+          "iteration": 18,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9836,
+          "gated_reward": 0.9836,
+          "complete_enough": true
+        },
+        {
+          "iteration": 19,
+          "strategy": "baseline",
+          "raw_reward": 0.9809,
+          "gated_reward": 0.9809,
+          "complete_enough": true
+        }
+      ]
+    },
+    {
+      "case_id": "case_04_chf",
+      "description": "Acute decompensated heart failure with diuretic resistance.",
+      "n_iterations": 20,
+      "before_mean_reward": 0.9704,
+      "after_mean_reward": 0.974,
+      "improvement_pct": 0.37,
+      "best_strategy": "doctor_style",
+      "best_strategy_q_value": 0.9811,
+      "final_q_values": {
+        "baseline": 0.9633,
+        "verbose_context": 0.9633,
+        "structured_format": 0.5,
+        "with_correction_memory": 0.9633,
+        "doctor_style": 0.9811
+      },
+      "n_pulls": {
+        "baseline": 5,
+        "verbose_context": 2,
+        "structured_format": 0,
+        "with_correction_memory": 1,
+        "doctor_style": 12
+      },
+      "n_completeness_violations": 0,
+      "per_iteration": [
+        {
+          "iteration": 0,
+          "strategy": "baseline",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 1,
+          "strategy": "baseline",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 2,
+          "strategy": "baseline",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 3,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 4,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 5,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 6,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 7,
+          "strategy": "with_correction_memory",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 8,
+          "strategy": "baseline",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 9,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 10,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 11,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 12,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 13,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 14,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 15,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 16,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 17,
+          "strategy": "verbose_context",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        },
+        {
+          "iteration": 18,
+          "strategy": "doctor_style",
+          "raw_reward": 0.9811,
+          "gated_reward": 0.9811,
+          "complete_enough": true
+        },
+        {
+          "iteration": 19,
+          "strategy": "baseline",
+          "raw_reward": 0.9633,
+          "gated_reward": 0.9633,
+          "complete_enough": true
+        }
+      ]
+    }
+  ],
+  "shared_bandit": {
+    "n_iterations_per_case": 20,
+    "total_iterations": 80,
+    "before_mean_reward": 0.9658,
+    "after_mean_reward": 0.9774,
+    "improvement_pct": 1.21,
+    "best_strategy": "doctor_style",
+    "best_strategy_q_value": 0.9763,
+    "final_q_values": {
+      "baseline": 0.9596,
+      "verbose_context": 0.9593,
+      "structured_format": 0.9737,
+      "with_correction_memory": 0.9553,
+      "doctor_style": 0.9763
+    },
+    "n_pulls": {
+      "baseline": 6,
+      "verbose_context": 2,
+      "structured_format": 4,
+      "with_correction_memory": 3,
+      "doctor_style": 65
+    },
+    "n_completeness_violations": 0,
+    "per_case_reward": {
+      "case_01_dka": {
+        "n": 20,
+        "mean_reward": 0.9618,
+        "first_5_mean": 0.9575,
+        "last_5_mean": 0.9644
+      },
+      "case_02_pyelo": {
+        "n": 20,
+        "mean_reward": 0.9737,
+        "first_5_mean": 0.9683,
+        "last_5_mean": 0.9726
+      },
+      "case_03_cap": {
+        "n": 20,
+        "mean_reward": 0.9835,
+        "first_5_mean": 0.9831,
+        "last_5_mean": 0.9836
+      },
+      "case_04_chf": {
+        "n": 20,
+        "mean_reward": 0.9758,
+        "first_5_mean": 0.9704,
+        "last_5_mean": 0.9776
+      }
+    }
+  },
+  "aggregate_before_mean_reward": 0.9676,
+  "aggregate_after_mean_reward": 0.9713,
+  "aggregate_improvement_pct": 0.38,
+  "best_strategy_votes_across_cases": {
+    "with_correction_memory": 1,
+    "doctor_style": 3
+  },
+  "total_completeness_violations": 0,
+  "timestamp_utc": "2026-06-03T20:45:55.143356+00:00"
+}
