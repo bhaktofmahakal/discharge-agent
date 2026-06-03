@@ -1,0 +1,196 @@
+{
+  "patient_demographics": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "admission_discharge_dates": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "principal_diagnosis": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "secondary_diagnoses": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "hospital_course": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "procedures": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "discharge_medications": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "allergies": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "follow_up_instructions": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "pending_results": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "discharge_condition": {
+    "content": "[MISSING — requires clinician input]",
+    "is_complete": false,
+    "missing_fields": [
+      "no source data extractable"
+    ],
+    "flags": [
+      "No clinical data was successfully extracted from source PDFs."
+    ]
+  },
+  "medication_reconciliation": [],
+  "conflicts_detected": [],
+  "flags": [
+    {
+      "field": "pdf_ingestion:patient 2.pdf",
+      "severity": "warning",
+      "reason": "PDF extraction failed: Connection error.",
+      "action_required": "Review source PDF; agent will continue with available data."
+    },
+    {
+      "field": "admission_medications",
+      "severity": "warning",
+      "reason": "No admission medication list found in source documents. Patient was reportedly on Ayurvedic medications for T2DM — these are not documented in the source notes. Source evidence: Case record mentions 'Ayurvedic medication' for T2DM but no specific drugs listed.",
+      "action_required": "Clinician must obtain and document pre-admission medication list."
+    },
+    {
+      "field": "admission_medications",
+      "severity": "warning",
+      "reason": "No admission medication list found. Reconciliation incomplete.",
+      "action_required": "Clinician must manually review all pre-admission medications."
+    },
+    {
+      "field": "drug_interactions",
+      "severity": "info",
+      "reason": "Only 0 medication(s) available — drug interaction check requires at least 2 medications to be meaningful.",
+      "action_required": "No action required."
+    },
+    {
+      "field": "patient_name or mrn",
+      "severity": "warning",
+      "reason": "Required field 'patient_name or mrn' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "admission_date",
+      "severity": "warning",
+      "reason": "Required field 'admission_date' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "discharge_date",
+      "severity": "warning",
+      "reason": "Required field 'discharge_date' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "principal_diagnosis",
+      "severity": "warning",
+      "reason": "Required field 'principal_diagnosis' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "discharge_medications",
+      "severity": "warning",
+      "reason": "Required field 'discharge_medications' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "discharge_condition",
+      "severity": "warning",
+      "reason": "Required field 'discharge_condition' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "follow_up_instructions",
+      "severity": "warning",
+      "reason": "Required field 'follow_up_instructions' could not be extracted from source documents. Source evidence: Not found in any source document",
+      "action_required": "Clinician must fill this field before finalizing."
+    },
+    {
+      "field": "synthesis",
+      "severity": "critical",
+      "reason": "Synthesis call to Claude failed.",
+      "action_required": "Check API key, network, and retry."
+    }
+  ],
+  "draft_status": "partial_draft",
+  "clinician_review_required": true,
+  "disclaimer": "⚠️  DRAFT FOR CLINICIAN REVIEW ONLY. This document was AI-generated from source notes and must be verified and approved by a licensed clinician before any clinical use. AI systems can make errors.",
+  "generated_at": "2026-06-03T19:50:03.113643",
+  "agent_steps_taken": 11,
+  "source_documents": [
+    "patient 2.pdf"
+  ]
+}
