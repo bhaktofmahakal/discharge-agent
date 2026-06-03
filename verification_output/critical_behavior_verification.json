@@ -1,0 +1,62 @@
+{
+  "patient_id": "patient_2",
+  "behaviors": {
+    "c_discharge_date_conflict": {
+      "fired": true,
+      "value_a": "02/03/2026",
+      "value_b": "03/03/2026",
+      "source_a": "discharge_doctor_note_02_03_2026.pdf",
+      "source_b": "nursing_discharge_summary_03_03_2026.pdf"
+    },
+    "a_culture_vs_diagnosis": {
+      "fired": true,
+      "severity": "critical",
+      "reason": "Urine culture returned no significant bacteriuria but diagnosis includes pyelonephritis/UTI. Diagnosis may be based on imaging/clinical criteria. Clinician must reconcile. Source evidence: CT KUB impression + Urine C/S report",
+      "action_required": "Verify whether pyelonephritis diagnosis is supported by CT/clinical criteria alone."
+    },
+    "b_missing_ayurvedic_admission_meds": {
+      "fired": true,
+      "severity": "warning",
+      "reason": "No admission medication list found in source documents. Patient was reportedly on Ayurvedic medications for T2DM \u2014 these are not documented in the source notes. Source evidence: Case record mentions 'Ayurvedic medication' for T2DM but no specific drugs listed.",
+      "action_required": "Clinician must obtain and document pre-admission medication list."
+    }
+  },
+  "merged_source_documents": [
+    "admission_note_26_02_2026.pdf",
+    "lab_report_urine_culture_27_02_2026.pdf",
+    "consultation_urology_27_02_2026.pdf",
+    "consultation_medicine_28_02_2026.pdf",
+    "discharge_doctor_note_02_03_2026.pdf",
+    "nursing_discharge_summary_03_03_2026.pdf",
+    "ct_kub_report_28_02_2026.pdf"
+  ],
+  "merge_conflicts_count": 2,
+  "merge_conflicts": [
+    {
+      "field": "diagnosis",
+      "value_a": "B/L Pyelonephritis on a background of Type 2 diabetes mellitus (DKA on admission, resolved)",
+      "source_a": "discharge_doctor_note_02_03_2026.pdf",
+      "value_b": "Diabetic ketoacidosis",
+      "source_b": "admission_note_26_02_2026.pdf",
+      "resolution": "flagged_for_clinician"
+    },
+    {
+      "field": "discharge_date",
+      "value_a": "02/03/2026",
+      "source_a": "discharge_doctor_note_02_03_2026.pdf",
+      "value_b": "03/03/2026",
+      "source_b": "nursing_discharge_summary_03_03_2026.pdf",
+      "resolution": "flagged_for_clinician"
+    }
+  ],
+  "blood_culture_pending_flag": {
+    "fired": true,
+    "reason": "Blood culture was sent but no result is available in source documents."
+  },
+  "pending_results_in_merged_data": [
+    "Blood culture (2026-02-27)",
+    "Blood culture (result not yet available)"
+  ],
+  "failures": [],
+  "exit_code": 0
+}
